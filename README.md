@@ -1,4 +1,4 @@
-# Snapchain
+# Snapchainc
 
 The open-source, canonical implementation of Farcaster's [Snapchain](https://github.com/farcasterxyz/protocol/discussions/207) network. 
 
